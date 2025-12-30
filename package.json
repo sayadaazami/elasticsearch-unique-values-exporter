@@ -1,0 +1,15 @@
+{
+  "name": "elastic-search-unique-values",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Extract unique values from Elasticsearch index",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.11.0",
+    "dotenv": "^16.3.1"
+  }
+}
+
